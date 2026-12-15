@@ -1,14 +1,14 @@
 import type { ComponentType } from "react";
 import { VscAzureDevops } from "react-icons/vsc";
 import {
-  SiAnthropic, SiExpress, SiFastapi, SiGit, SiGithub, SiGithubactions, SiGraphql, SiJavascript, SiMongodb, SiMysql,
+  SiAnthropic, SiLangchain, SiRabbitmq, SiExpress, SiFastapi, SiGit, SiGithub, SiGithubactions, SiGraphql, SiJavascript, SiMongodb, SiMysql,
   SiNestjs, SiNextdotjs, SiNodedotjs, SiPinia, SiPython, SiQuasar, SiReact, SiRedis, SiRedux, SiTailwindcss, SiTypescript,
   SiVercel, SiVuedotjs, SiXstate,
 } from "react-icons/si";
 import {
   Bot, Box, Boxes, Brain, CheckCheck, Cloud, Compass, Component, Database, Gauge, GitPullRequest, GraduationCap, Kanban,
   Layers, MousePointer2, Network, Plug, Repeat, Share2, Shapes, Sparkles, Table2, SquareTerminal, Workflow, ClipboardList,
-  Monitor, Server, Rocket, Wrench,
+  Monitor, Server, Rocket, Cable, FileSearch, Scale,Wrench,
 } from "lucide-react";
 
 export type SkillIcon = ComponentType<{ className?: string; size?: number | string; "aria-hidden"?: boolean }>;
@@ -24,10 +24,10 @@ export const SKILL_GROUPS: SkillGroup[] = [
   ] },
   { title: "Backend", icon: Server, skills: [
     { name: "Node.js", icon: SiNodedotjs, key: true }, { name: "NestJS", icon: SiNestjs, key: true }, { name: "Express.js", icon: SiExpress },
-    { name: "Python", icon: SiPython, key: true }, { name: "FastAPI", icon: SiFastapi, key: true }, { name: "REST APIs", icon: Network }, { name: "GraphQL", icon: SiGraphql },
+    { name: "Python", icon: SiPython, key: true }, { name: "FastAPI", icon: SiFastapi, key: true },{ name: "gRPC", icon: Cable }, { name: "RabbitMQ", icon: SiRabbitmq }, { name: "REST APIs", icon: Network }, { name: "GraphQL", icon: SiGraphql },
   ] },
   { title: "AI / GenAI", icon: Brain, skills: [
-    { name: "AI / GenAI", icon: Brain, key: true }, { name: "LLM applications", icon: Bot }, { name: "Prompt Engineering", icon: SquareTerminal },
+    { name: "AI / GenAI", icon: Brain, key: true }, { name: "LLM applications", icon: Bot }, { name: "LangChain", icon: SiLangchain }, { name: "RAG chatbots", icon: FileSearch },{ name: "Prompt Engineering", icon: SquareTerminal },
     { name: "AI-powered workflows", icon: Workflow }, { name: "AI-assisted development", icon: Sparkles }, { name: "Python/FastAPI AI backends", icon: SiFastapi },
   ] },
   { title: "Databases", icon: Database, skills: [
@@ -35,7 +35,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     { name: "Redis", icon: SiRedis }, { name: "Database Design", icon: Table2 }, { name: "Data Modeling", icon: Shapes },
   ] },
   { title: "Architecture", icon: Compass, skills: [
-    { name: "Solution Architecture", icon: Compass }, { name: "System Design", icon: Layers }, { name: "SaaS Architecture", icon: Cloud },
+    { name: "Solution Architecture", icon: Compass }, { name: "Load Balancing", icon: Scale }, { name: "System Design", icon: Layers }, { name: "SaaS Architecture", icon: Cloud },
     { name: "API Architecture", icon: Plug }, { name: "Microservices", icon: Boxes }, { name: "SOLID", icon: Component }, { name: "OOP", icon: Box },
     { name: "Clean Code", icon: CheckCheck }, { name: "Performance Optimization", icon: Gauge },
   ] },
@@ -62,6 +62,6 @@ const BRAND_COLORS: Record<string, string> = {
   "React.js": "#61DAFB", "Next.js": FG, TypeScript: "#3178C6", "Vue.js": "#4FC08D", JavaScript: "#F7DF1E", "Tailwind CSS": "#06B6D4",
   Redux: "#764ABC", Pinia: "#FFD859", Quasar: "#1976D2", XState: FG, "Node.js": "#5FA04E", NestJS: "#E0234E", "Express.js": FG,
   Python: "#3776AB", FastAPI: "#009688", GraphQL: "#E10098", "Python/FastAPI AI backends": "#009688", MongoDB: "#47A248", MySQL: "#4479A1",
-  Redis: "#FF4438", Git: "#F05032", GitHub: FG, "GitHub Actions": "#2088FF", "Azure DevOps": "#0078D7", Vercel: FG, "Claude Code": "#D97757",
+  Redis: "#FF4438", Git: "#F05032", GitHub: FG, "GitHub Actions": "#2088FF", "Azure DevOps": "#0078D7", Vercel: FG, "Claude Code": "#D97757",RabbitMQ: "#FF6600", LangChain: FG,
 };
 export const brandColor = (name: string) => BRAND_COLORS[name] ?? "rgb(var(--brand))";

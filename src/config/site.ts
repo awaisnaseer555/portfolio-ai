@@ -12,7 +12,7 @@ export const SITE = {
   availability: "Available for new projects",
   resume: "https://docs.google.com/document/d/19p8LQzXHZx6mlxL0yFTli2xHtgyOLVYz/edit?pli=1",
   /** Your photo: drop a file in /public/profile and update this path (e.g. "/profile/awais.jpg"). */
-  profileImage: "/profile/awais.svg",
+  profileImage: "/profile/awais.jpeg",
   /** Single source of truth for booking. Set NEXT_PUBLIC_CALENDLY_URL in .env.local */
   calendly: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "",
   title: "Awais Naseer | Full-Stack & AI Engineer | Solution Architect",

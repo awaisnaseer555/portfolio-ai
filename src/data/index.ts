@@ -39,8 +39,18 @@ export const PROJECTS: Project[] = [
 ];
 
 export const JOBS: Job[] = [
-  { company: "Webmax Solutions", role: "Senior Full-Stack & AI Engineer", period: "December 2025 – Present", points: ["Technical ownership of full-stack web and SaaS delivery.", "Architecture and API design with modern React/Next.js and Node.js stacks."] },
-  { company: "Devbox", role: "Senior Software Engineer", period: "October 2024 – November 2025", points: ["Built APIs and front-ends for web applications.", "Applied AI-assisted development to speed up delivery."] },
+  { company: "Webmax Solutions", role: "Senior Full-Stack Engineer", period: "December 2025 – Present", points: [
+    "Own full-stack delivery of web and SaaS applications, from architecture through deployment.",
+    "Design system architecture and APIs on modern React/Next.js and Node.js stacks.",
+    "Build a RAG chatbot with LangChain that answers from company knowledge using retrieval.",
+    "Use Redis for caching and fast data access to keep responses quick.",
+    "Run services behind a load balancer for scalability and availability.",
+  ] },
+  { company: "Devbox", role: "Senior Software Engineer", period: "October 2024 – November 2025", points: [
+    "Built APIs and front-ends for web applications.",
+    "Designed and developed microservices that communicate over gRPC and RabbitMQ messaging.",
+    "Applied AI-assisted development to speed up delivery.",
+  ] },
   { company: "TEO International", role: "Associate Principal Software Engineer", period: "September 2022 – August 2024", points: ["Led development teams, code reviews and architecture decisions.", "Delivered complex enterprise workflows."] },
   { company: "TeReSol Pvt. Ltd.", role: "Senior Software Design Engineer", period: "December 2020 – August 2022", points: ["Designed and developed front-end and back-end features.", "Focused on performance and maintainability."] },
   { company: "Uforia Infotech", role: "Application Developer", period: "April 2019 – December 2020", points: ["Developed web applications and APIs in a growing engineering team."] },

@@ -13,11 +13,11 @@ export default function Footer() {
           <p className="text-lg font-bold">{SITE.name}</p>
 
           <p className="mt-2 text-mute">
-            AI &amp; Full-Stack Engineer
+            AI ML &amp; Full-Stack Engineer
             <br />
             Solution Architect
             <br />
-            Principal Software Engineer
+            Software Engineer
           </p>
 
           <div className="mt-4">
